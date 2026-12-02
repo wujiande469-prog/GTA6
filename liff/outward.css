@@ -1,0 +1,42 @@
+/* ?view=outward — the owner's manage page of a 事業官方帳號 (secretary palette). */
+body.outward .card h3 { margin: 0 0 6px; color: #2b2a4a; }
+body.outward .card .btn { margin-top: 10px; }
+body.outward .card.paused { background: #fff6e0; border: 2px solid #ffc53d; }
+body.outward .card.paused h3 { color: #8a5a00; }
+body.outward .row { display: flex; align-items: center; gap: 10px; margin-top: 12px; flex-wrap: wrap; }
+body.outward .row input[type='checkbox'] { width: 22px; height: 22px; flex: none; }
+body.outward .btn.step { width: 44px; min-height: 44px; margin-top: 0; padding: 0; font-size: 20px; }
+body.outward .cap { min-width: 2ch; text-align: center; font-size: 22px; font-weight: 700; color: #5866d6; }
+body.outward .ok { color: #2f8f72; margin: 0; }
+body.outward .pos-q { display: grid; gap: 4px; margin-top: 10px; font-size: 15px; }
+body.outward .pos-q input { width: 100%; box-sizing: border-box; min-height: 44px; padding: 8px 12px; border: 2px solid #c9cef2; border-radius: 14px; font: inherit; }
+body.outward .pos summary { color: #5866d6; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+body.outward .feed-item { border-top: 1px solid #e4e7fb; padding: 10px 0; }
+body.outward .feed-item:first-of-type { border-top: 0; }
+body.outward .feed-item time { font-size: 13px; color: #6b6a8c; }
+body.outward .feed-item p { margin: 4px 0 0; white-space: pre-line; line-height: 1.7; }
+body.outward .bc-form { display: grid; gap: 10px; }
+body.outward .bc-form input, body.outward .bc-form textarea { width: 100%; box-sizing: border-box; min-height: 44px; padding: 10px 12px; border: 2px solid #c9cef2; border-radius: 14px; font: inherit; }
+body.outward .bc-preview { border-radius: 16px; overflow: hidden; border: 1px solid #e4e7fb; max-width: 300px; }
+body.outward .bc-head { background: #e4e8ff; padding: 12px 14px; font-weight: 700; color: #2b2a4a; }
+body.outward .bc-body { padding: 12px 14px; font-size: 14px; line-height: 1.7; white-space: pre-line; color: #2b2a4a; background: #fff; }
+body.outward .bc-btn { margin: 0 14px 14px; padding: 10px; border-radius: 10px; background: #5866d6; color: #fff; text-align: center; font-size: 14px; }
+body.outward select { width: 100%; min-height: 44px; padding: 8px 12px; border: 2px solid #c9cef2; border-radius: 14px; font: inherit; background: #fff; color: #2b2a4a; }
+body.outward .pos-q input.bad, body.outward input.bad { border-color: #e0667f; }
+body.outward .bk-note { white-space: pre-line; }
+body.outward .feed-item .btn { margin-top: 8px; }
+body.outward .game { display: flex; gap: 14px; align-items: center; padding: 14px; border-radius: 18px; background: #fff; box-shadow: 0 6px 16px rgba(88, 102, 214, 0.12); text-decoration: none; color: #2b2a4a; min-height: 72px; }
+body.outward .game + .game { margin-top: 12px; }
+body.outward .game span { font-size: 34px; }
+body.outward .game b { display: block; font-size: 17px; }
+body.outward .game small { color: #6b6a8c; }
+body.outward .sc-card { position: relative; aspect-ratio: 2 / 1; border-radius: 18px; overflow: hidden; background: linear-gradient(160deg, #fff6d6, #ffe7a0); touch-action: none; }
+body.outward .sc-face { position: absolute; inset: 0; display: grid; place-content: center; gap: 6px; text-align: center; padding: 12px; color: #2b2a4a; }
+body.outward .sc-win { font-size: 24px; }
+body.outward .sc-miss { font-size: 17px; }
+body.outward .sc-cover { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; }
+body.outward .sc-prize { display: grid; grid-template-columns: 1fr 84px 84px 44px; gap: 6px; align-items: center; margin-top: 8px; }
+body.outward .sc-prize input { width: 100%; box-sizing: border-box; min-height: 44px; padding: 6px 8px; border: 2px solid #c9cef2; border-radius: 12px; font: inherit; }
+body.outward .sc-prize label { display: flex; align-items: center; gap: 2px; font-size: 13px; color: #6b6a8c; }
+body.outward .oaw-bad { color: #e0667f; }
+body.outward button.link { background: none; border: 0; padding: 10px 0; color: #5866d6; font: inherit; text-decoration: underline; min-height: 44px; }
